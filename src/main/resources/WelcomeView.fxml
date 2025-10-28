@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- 根元素添加 fx:controller 属性 -->
+<VBox xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.health.detection.controller.WelcomeController"
+      spacing="10" alignment="CENTER">
+    <children>
+        <Label text="欢迎使用健康检测系统！" />
+        <!-- 第 8 行左右：如果这是按钮，确保 onAction="#methodName"，方法名匹配控制器 -->
+        <Button text="开始检测" onAction="#startDetection" />
+        <!-- 其他元素 -->
+    </children>
+</VBox>

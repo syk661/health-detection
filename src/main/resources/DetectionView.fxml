@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.text.Text?>
+<VBox alignment="TOP_LEFT" spacing="20" xmlns="http://javafx.com/javafx/21" padding="20">
+    <Text text="设备检测" style="-fx-font-size: 20px;"/>
+
+    <!-- 串口选择区 -->
+    <HBox spacing="10">
+        <Text text="选择串口："/>
+        <ComboBox fx:id="portComboBox" prefWidth="150"/>
+        <Button text="刷新串口" onAction="#refreshPorts"/>
+        <Button text="连接设备" onAction="#connectDevice"/>
+    </HBox>
+
+    <!-- 检测控制区 -->
+    <HBox spacing="10">
+        <Button text="开始检测" onAction="#startDetection"/>
+        <Button text="停止检测" onAction="#stopDetection" disable="true"/>
+    </HBox>
+
+    <!-- 结果显示区 -->
+    <Text text="检测结果："/>
+    <TextArea fx:id="resultArea" prefHeight="300" prefWidth="750" editable="false"/>
+</VBox>
